@@ -1,0 +1,19 @@
+{
+  "name": "shopledger",
+  "version": "1.0.0",
+  "description": "Local point of sale, inventory, GST invoicing, and Khata credit ledger",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Rohit <rohit@shopledger.invalid>",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^1.20.4",
+    "express": "^4.22.0"
+  }
+}

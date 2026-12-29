@@ -1,0 +1,29 @@
+{
+  "nextOrderId": 1003,
+  "nextSettlementId": 501,
+  "products": [
+    { "id": 1, "sku": "DEMO-001", "name": "Demo Rice 5kg", "category": "Staples & Grains", "unit": "bag", "hsn": "1006", "price": 640, "stock": 18, "reserved": 2, "reorderLevel": 10 },
+    { "id": 2, "sku": "DEMO-002", "name": "Demo Ghee 500ml", "category": "Dairy & Ghee", "unit": "jar", "hsn": "0405", "price": 450, "stock": 12, "reserved": 0, "reorderLevel": 5 },
+    { "id": 3, "sku": "DEMO-003", "name": "Demo Tea 250g", "category": "Beverages & Packaged", "unit": "packet", "hsn": "0902", "price": 140, "stock": 30, "reserved": 0, "reorderLevel": 8 },
+    { "id": 4, "sku": "DEMO-004", "name": "Demo Sunflower Oil 1L", "category": "Oils & Spices", "unit": "bottle", "hsn": "1512", "price": 190, "stock": 20, "reserved": 0, "reorderLevel": 8 }
+  ],
+  "customers": [
+    { "id": 1, "name": "Demo Wholesale Account", "phone": "", "type": "Wholesale", "gstin": "", "creditLimit": 5000, "openingBalance": 0, "totalBilled": 907.2, "totalSettled": 0, "balance": 907.2 }
+  ],
+  "orders": [
+    {
+      "id": 1001, "date": "01/04/2026", "customer": "Walk-in", "customerId": null,
+      "paymentMode": "cash", "status": "completed", "coupon": "",
+      "items": [{ "id": 1, "sku": "DEMO-001", "name": "Demo Rice 5kg", "hsn": "1006", "price": 640, "qty": 1 }],
+      "subtotal": 640, "discount": 0, "tax": 32, "total": 672
+    },
+    {
+      "id": 1002, "date": "02/04/2026", "customer": "Demo Wholesale Account", "customerId": 1,
+      "paymentMode": "khata", "status": "completed", "coupon": "SAVE10",
+      "items": [{ "id": 2, "sku": "DEMO-002", "name": "Demo Ghee 500ml", "hsn": "0405", "price": 450, "qty": 2 }],
+      "subtotal": 900, "discount": 90, "tax": 97.2, "total": 907.2
+    }
+  ],
+  "settlements": [],
+  "auditLog": []
+}
